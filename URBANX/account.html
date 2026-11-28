@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account – URBANX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announce">Free shipping on orders above ₹1,999 &nbsp;|&nbsp; Cash on Delivery available</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <a href="index.html" class="logo">URBAN<span>X</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="shop.html?sort=newest">New Arrivals</a>
+        <a href="shop.html?group=Men">Men</a>
+        <a href="shop.html?group=Women">Women</a>
+        <a href="shop.html?group=Sneakers">Sneakers</a>
+        <a href="shop.html?group=Accessories">Accessories</a>
+        <a href="shop.html?sale=1" class="sale-link">Sale</a>
+      </nav>
+      <div class="header-actions">
+        <a href="shop.html#shop-search" aria-label="Search">Search</a>
+        <a href="account.html" aria-label="Account">Account</a>
+        <a href="cart.html" aria-label="Cart">Cart (0)</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title-bar">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / My Account</p>
+        <h1>My Account</h1>
+      </div>
+    </div>
+
+    <!-- NOTE: Once login exists (Phase 3), this page will only open for logged-in customers.
+         Right now anyone can open it, and everything on it is sample content. -->
+    <div class="container account-layout">
+
+      <nav class="account-nav" aria-label="Account sections">
+        <a href="#profile" class="active">Personal Info</a>
+        <a href="#addresses">Saved Addresses</a>
+        <a href="#wishlist">Wishlist</a>
+        <a href="#orders">Order History</a>
+        <a href="#order-detail">Order Details</a>
+        <a href="login.html">Log Out</a>
+      </nav>
+
+      <div>
+
+        <!-- ===== PERSONAL INFO ===== -->
+        <section class="panel" id="profile" aria-labelledby="profile-title">
+          <h2 id="profile-title">Personal Information</h2>
+          <form action="#" data-needs-backend>
+            <div class="form-row">
+              <div class="form-field"><label for="p-name">Full name</label><input type="text" id="p-name" value="Sample Name"></div>
+              <div class="form-field"><label for="p-phone">Mobile number</label><input type="tel" id="p-phone" value="9000000000"></div>
+            </div>
+            <div class="form-field"><label for="p-email">Email</label><input type="email" id="p-email" value="sample@example.com" readonly></div>
+            <button type="button" data-needs-backend class="btn btn-dark">Save Changes</button>
+          </form>
+        </section>
+
+        <!-- ===== SAVED ADDRESSES ===== -->
+        <section class="panel" id="addresses" aria-labelledby="addr-title">
+          <h2 id="addr-title">Saved Addresses</h2>
+          <div class="address-grid">
+            <div class="address-card">
+              <span class="tag">Default</span>
+              <h3>Home</h3>
+              <p>Sample Name<br>12 Sample Street, Alkapuri<br>Vadodara, Gujarat 390007<br>90000 00000</p>
+              <div class="actions"><button type="button" data-needs-backend class="link-button">Edit</button><button type="button" data-needs-backend class="link-button">Delete</button></div>
+            </div>
+            <div class="address-card">
+              <h3>Office</h3>
+              <p>Sample Name<br>45 Sample Road, Sayajigunj<br>Vadodara, Gujarat 390005<br>90000 00000</p>
+              <div class="actions"><button type="button" data-needs-backend class="link-button">Edit</button><button type="button" data-needs-backend class="link-button">Delete</button></div>
+            </div>
+          </div>
+          <p style="margin-top:20px"><button type="button" data-needs-backend class="btn btn-outline">+ Add New Address</button></p>
+        </section>
+
+        <!-- ===== WISHLIST ===== -->
+        <section class="panel" id="wishlist" aria-labelledby="wish-title">
+          <h2 id="wish-title">Wishlist</h2>
+          <!-- account.js fills this with the products you saved with the heart button -->
+          <div class="product-grid" id="wishlist-grid" style="grid-template-columns:repeat(auto-fill,minmax(160px,1fr))"></div>
+          <div class="empty-state" id="wishlist-empty" hidden>
+            <h2>Your wishlist is empty</h2>
+            <p>Tap the heart on any product to save it here.</p>
+            <a href="shop.html" class="btn btn-dark">Browse Products</a>
+          </div>
+        </section>
+
+        <!-- ===== ORDER HISTORY ===== -->
+        <section class="panel" id="orders" aria-labelledby="orders-title">
+          <h2 id="orders-title">Order History</h2>
+          <div class="table-wrap">
+            <table class="table">
+              <thead>
+                <tr><th>Order</th><th>Date</th><th>Items</th><th>Total</th><th>Status</th><th></th></tr>
+              </thead>
+              <tbody>
+                <tr><td>#UX-1003</td><td>Sample date</td><td>2</td><td>₹6,298</td><td><span class="status shipped">Shipped</span></td><td><a href="#order-detail"><u>View</u></a></td></tr>
+                <tr><td>#UX-1002</td><td>Sample date</td><td>1</td><td>₹3,499</td><td><span class="status delivered">Delivered</span></td><td><a href="#order-detail"><u>View</u></a></td></tr>
+                <tr><td>#UX-1001</td><td>Sample date</td><td>3</td><td>₹4,197</td><td><span class="status delivered">Delivered</span></td><td><a href="#order-detail"><u>View</u></a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ===== ORDER DETAILS + STATUS TRACKING ===== -->
+        <section class="panel" id="order-detail" aria-labelledby="od-title">
+          <h2 id="od-title">Order #UX-1003</h2>
+
+          <ol class="tracker" aria-label="Order status">
+            <li class="done">Placed</li>
+            <li class="done">Packed</li>
+            <li class="done">Shipped</li>
+            <li>Out for delivery</li>
+            <li>Delivered</li>
+          </ol>
+
+          <div class="table-wrap" style="margin-top:24px">
+            <table class="table">
+              <thead><tr><th>Item</th><th>Size / Color</th><th>Qty</th><th>Price</th></tr></thead>
+              <tbody>
+                <tr><td>Heavyweight Black Hoodie</td><td>M / Black</td><td>1</td><td>₹2,499</td></tr>
+                <tr><td>Street Runner Low</td><td>UK 9 / White</td><td>1</td><td>₹4,499</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div style="margin-top:20px">
+            <div class="summary-row"><span>Subtotal</span><span>₹6,998</span></div>
+            <div class="summary-row"><span>Shipping</span><span>Free</span></div>
+            <div class="summary-row discount"><span>Coupon</span><span>− ₹700</span></div>
+            <div class="summary-total" style="margin-bottom:0"><span>Total</span><span>₹6,298</span></div>
+          </div>
+          <p class="form-hint" style="margin-top:16px">Payment: Cash on Delivery · Delivering to: Home, Alkapuri, Vadodara</p>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-footer">URBAN<span>X</span></a>
+        <p class="footer-tagline">Wear Your Identity.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html?group=Men">Men</a>
+        <a href="shop.html?group=Women">Women</a>
+        <a href="shop.html?group=Sneakers">Sneakers</a>
+        <a href="shop.html?group=Accessories">Accessories</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#">Shipping &amp; Delivery</a>
+        <a href="#">Returns &amp; Exchanges</a>
+        <a href="#">Size Guide</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <a href="login.html">Login / Sign up</a>
+        <a href="cart.html">Cart</a>
+        <a href="account.html#orders">Track Order</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 URBANX. All rights reserved.</p>
+      <p>Made in India</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/account.js"></script>
+
+</body>
+</html>

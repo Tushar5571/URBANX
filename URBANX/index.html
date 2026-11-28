@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens properly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URBANX – Wear Your Identity</title>
+  <meta name="description" content="URBANX: premium streetwear, sneakers and accessories in India.">
+
+  <!-- Fonts from Google (needs internet). If offline, the page falls back to system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== ANNOUNCEMENT BAR ========== -->
+  <div class="announce">Free shipping on orders above ₹1,999 &nbsp;|&nbsp; Cash on Delivery available</div>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Hidden checkbox: lets the mobile menu open/close with CSS only (no JavaScript) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <a href="index.html" class="logo">URBAN<span>X</span></a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="shop.html?sort=newest">New Arrivals</a>
+        <a href="shop.html?group=Men">Men</a>
+        <a href="shop.html?group=Women">Women</a>
+        <a href="shop.html?group=Sneakers">Sneakers</a>
+        <a href="shop.html?group=Accessories">Accessories</a>
+        <a href="shop.html?sale=1" class="sale-link">Sale</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="shop.html#shop-search" aria-label="Search">Search</a>
+        <a href="login.html" aria-label="Account">Account</a>
+        <a href="cart.html" aria-label="Cart">Cart (0)</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <!-- To use a real photo: put it in an "images" folder, then in style.css
+           change .hero-image's background to: url("images/hero.jpg") center/cover -->
+      <div class="hero-image" role="img" aria-label="URBANX campaign image"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Winter Collection 2026</p>
+        <h1>Wear Your<br>Identity.</h1>
+        <p class="hero-text">Premium streetwear, sneakers and accessories built for people who stand out.</p>
+        <a href="shop.html" class="btn btn-light">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- ========== SHOP BY CATEGORY ========== -->
+    <section class="section container">
+      <div class="section-head">
+        <h2>Shop by Category</h2>
+      </div>
+      <div class="category-grid">
+        <a href="shop.html?group=Men" class="category-card cat-men"><span>Men</span></a>
+        <a href="shop.html?group=Women" class="category-card cat-women"><span>Women</span></a>
+        <a href="shop.html?group=Sneakers" class="category-card cat-sneakers"><span>Sneakers</span></a>
+        <a href="shop.html?group=Accessories" class="category-card cat-acc"><span>Accessories</span></a>
+      </div>
+    </section>
+
+    <!-- ========== NEW ARRIVALS ========== -->
+    <section class="section container">
+      <div class="section-head">
+        <h2>New Arrivals</h2>
+        <a href="shop.html" class="view-all">View all</a>
+      </div>
+      <div class="product-grid" id="grid-new"></div>
+    </section>
+
+    <!-- ========== TRENDING SNEAKERS ========== -->
+    <section class="section section-beige">
+      <div class="container">
+        <div class="section-head">
+          <h2>Trending Sneakers</h2>
+          <a href="shop.html" class="view-all">View all</a>
+        </div>
+        <div class="product-grid" id="grid-sneakers"></div>
+      </div>
+    </section>
+
+    <!-- ========== PROMO BANNER ========== -->
+    <section class="section container">
+      <div class="promo">
+        <div>
+          <p class="eyebrow">Limited time</p>
+          <h2>End of Season Sale</h2>
+          <p>Up to 40% off on selected jackets, hoodies and sneakers.</p>
+        </div>
+        <a href="shop.html?sale=1" class="btn btn-light">Shop the Sale</a>
+      </div>
+    </section>
+
+    <!-- ========== BEST SELLERS ========== -->
+    <section class="section container">
+      <div class="section-head">
+        <h2>Best Sellers</h2>
+        <a href="shop.html" class="view-all">View all</a>
+      </div>
+      <div class="product-grid" id="grid-best"></div>
+    </section>
+
+    <!-- ========== MEN'S & WOMEN'S COLLECTIONS ========== -->
+    <section class="section container">
+      <div class="collection-grid">
+        <a href="shop.html?group=Men" class="collection collection-men">
+          <p class="eyebrow">The Men's Edit</p>
+          <h2>Built for the street</h2>
+          <span class="link-underline">Explore Men</span>
+        </a>
+        <a href="shop.html?group=Women" class="collection collection-women">
+          <p class="eyebrow">The Women's Edit</p>
+          <h2>Effortless, every day</h2>
+          <span class="link-underline">Explore Women</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========== NEWSLETTER ========== -->
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <h2>Join the URBANX list</h2>
+        <p>Get early access to drops and exclusive offers.</p>
+        <!-- NOTE: This form does not send anything yet. It will work once we add JavaScript and a backend. -->
+        <form class="newsletter-form" data-needs-backend>
+          <label for="email" class="visually-hidden">Email address</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-light">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-footer">URBAN<span>X</span></a>
+        <p class="footer-tagline">Wear Your Identity.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html?group=Men">Men</a>
+        <a href="shop.html?group=Women">Women</a>
+        <a href="shop.html?group=Sneakers">Sneakers</a>
+        <a href="shop.html?group=Accessories">Accessories</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#">Shipping &amp; Delivery</a>
+        <a href="#">Returns &amp; Exchanges</a>
+        <a href="#">Size Guide</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <a href="login.html">Login / Sign up</a>
+        <a href="cart.html">Cart</a>
+        <a href="account.html#orders">Track Order</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 URBANX. All rights reserved.</p>
+      <p>Made in India</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+
+</body>
+</html>

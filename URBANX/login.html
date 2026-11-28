@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login – URBANX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announce">Free shipping on orders above ₹1,999 &nbsp;|&nbsp; Cash on Delivery available</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <a href="index.html" class="logo">URBAN<span>X</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="shop.html?sort=newest">New Arrivals</a>
+        <a href="shop.html?group=Men">Men</a>
+        <a href="shop.html?group=Women">Women</a>
+        <a href="shop.html?group=Sneakers">Sneakers</a>
+        <a href="shop.html?group=Accessories">Accessories</a>
+        <a href="shop.html?sale=1" class="sale-link">Sale</a>
+      </nav>
+      <div class="header-actions">
+        <a href="shop.html#shop-search" aria-label="Search">Search</a>
+        <a href="login.html" aria-label="Account">Account</a>
+        <a href="cart.html" aria-label="Cart">Cart (0)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-wrap">
+    <div class="auth-card">
+      <h1>Welcome back</h1>
+      <p class="lead">Log in to see your orders, wishlist and saved addresses.</p>
+
+      <!-- Login does not work yet. It needs a backend (Phase 3). -->
+      <form action="#" data-needs-backend>
+        <div class="form-field">
+          <label for="login-email">Email</label>
+          <input type="email" id="login-email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" autocomplete="current-password" required>
+        </div>
+        <div class="auth-row">
+          <label class="check" style="margin:0"><input type="checkbox"> Remember me</label>
+          <a href="forgot-password.html">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn btn-dark btn-block">Log In</button>
+      </form>
+
+      <p class="auth-links">New to URBANX? <a href="signup.html">Create an account</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-footer">URBAN<span>X</span></a>
+        <p class="footer-tagline">Wear Your Identity.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html?group=Men">Men</a>
+        <a href="shop.html?group=Women">Women</a>
+        <a href="shop.html?group=Sneakers">Sneakers</a>
+        <a href="shop.html?group=Accessories">Accessories</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#">Shipping &amp; Delivery</a>
+        <a href="#">Returns &amp; Exchanges</a>
+        <a href="#">Size Guide</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <a href="login.html">Login / Sign up</a>
+        <a href="cart.html">Cart</a>
+        <a href="account.html#orders">Track Order</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 URBANX. All rights reserved.</p>
+      <p>Made in India</p>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

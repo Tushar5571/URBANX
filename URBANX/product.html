@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heavyweight Black Hoodie – URBANX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announce">Free shipping on orders above ₹1,999 &nbsp;|&nbsp; Cash on Delivery available</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <a href="index.html" class="logo">URBAN<span>X</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="shop.html?sort=newest">New Arrivals</a>
+        <a href="shop.html?group=Men">Men</a>
+        <a href="shop.html?group=Women">Women</a>
+        <a href="shop.html?group=Sneakers">Sneakers</a>
+        <a href="shop.html?group=Accessories">Accessories</a>
+        <a href="shop.html?sale=1" class="sale-link">Sale</a>
+      </nav>
+      <div class="header-actions">
+        <a href="shop.html#shop-search" aria-label="Search">Search</a>
+        <a href="login.html" aria-label="Account">Account</a>
+        <a href="cart.html" aria-label="Cart">Cart (0)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- product.js fills this in using the id in the page address -->
+    <div id="product-root"></div>
+
+    <section class="section">
+      <div class="section-head"><h2>You May Also Like</h2></div>
+      <div class="product-grid" id="related-grid"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-footer">URBAN<span>X</span></a>
+        <p class="footer-tagline">Wear Your Identity.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html?group=Men">Men</a>
+        <a href="shop.html?group=Women">Women</a>
+        <a href="shop.html?group=Sneakers">Sneakers</a>
+        <a href="shop.html?group=Accessories">Accessories</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#">Shipping &amp; Delivery</a>
+        <a href="#">Returns &amp; Exchanges</a>
+        <a href="#">Size Guide</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <a href="login.html">Login / Sign up</a>
+        <a href="cart.html">Cart</a>
+        <a href="account.html#orders">Track Order</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 URBANX. All rights reserved.</p>
+      <p>Made in India</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/product.js"></script>
+
+</body>
+</html>

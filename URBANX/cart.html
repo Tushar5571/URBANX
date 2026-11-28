@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart – URBANX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announce">Free shipping on orders above ₹1,999 &nbsp;|&nbsp; Cash on Delivery available</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <a href="index.html" class="logo">URBAN<span>X</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="shop.html?sort=newest">New Arrivals</a>
+        <a href="shop.html?group=Men">Men</a>
+        <a href="shop.html?group=Women">Women</a>
+        <a href="shop.html?group=Sneakers">Sneakers</a>
+        <a href="shop.html?group=Accessories">Accessories</a>
+        <a href="shop.html?sale=1" class="sale-link">Sale</a>
+      </nav>
+      <div class="header-actions">
+        <a href="shop.html#shop-search" aria-label="Search">Search</a>
+        <a href="login.html" aria-label="Account">Account</a>
+        <a href="cart.html" aria-label="Cart">Cart (2)</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title-bar">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Cart</p>
+        <h1>Your Cart</h1>
+      </div>
+    </div>
+
+    <div class="container cart-layout">
+
+      <section aria-label="Cart items">
+        <!-- Lines are added here by cart-page.js -->
+        <div id="cart-items"></div>
+
+        <!-- Shown when the cart is empty -->
+        <div class="empty-state" id="cart-empty" hidden>
+          <h2>Your cart is empty</h2>
+          <p>Looks like you haven't added anything yet.</p>
+          <a href="shop.html" class="btn btn-dark">Start Shopping</a>
+        </div>
+
+        <p style="margin-top:24px"><a href="shop.html" class="link-underline" style="color:var(--black);border-color:var(--black)">&larr; Continue shopping</a></p>
+      </section>
+
+      <aside class="summary" id="cart-summary" aria-label="Order summary" hidden>
+        <h2>Order Summary</h2>
+
+        <div class="summary-row"><span>Subtotal</span><span id="sum-subtotal">₹0</span></div>
+        <div class="summary-row"><span>Shipping</span><span id="sum-shipping">₹0</span></div>
+        <div class="summary-row discount" id="sum-discount-row" hidden><span id="sum-discount-label">Coupon</span><span id="sum-discount">₹0</span></div>
+
+        <form class="coupon" id="coupon-form">
+          <label for="coupon" class="visually-hidden">Coupon code</label>
+          <input type="text" id="coupon" placeholder="Coupon code" autocomplete="off">
+          <button type="submit" class="btn btn-outline">Apply</button>
+        </form>
+        <p class="form-hint" id="coupon-msg" role="status">Try URBANX10 for 10% off.</p>
+        <p><button type="button" class="link-button" id="remove-coupon" hidden>Remove coupon</button></p>
+
+        <div class="summary-total"><span>Total</span><span id="sum-total">₹0</span></div>
+
+        <a href="checkout.html" class="btn btn-dark btn-block">Proceed to Checkout</a>
+        <p class="summary-note" id="shipping-note"></p>
+        <p class="summary-note">Free shipping above ₹1,999, otherwise ₹99. Totals here are for the demo; once the backend is added, prices, coupons and stock will be checked on the server.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-footer">URBAN<span>X</span></a>
+        <p class="footer-tagline">Wear Your Identity.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html?group=Men">Men</a>
+        <a href="shop.html?group=Women">Women</a>
+        <a href="shop.html?group=Sneakers">Sneakers</a>
+        <a href="shop.html?group=Accessories">Accessories</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#">Shipping &amp; Delivery</a>
+        <a href="#">Returns &amp; Exchanges</a>
+        <a href="#">Size Guide</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <a href="login.html">Login / Sign up</a>
+        <a href="cart.html">Cart</a>
+        <a href="account.html#orders">Track Order</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 URBANX. All rights reserved.</p>
+      <p>Made in India</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart-page.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout – URBANX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announce">Free shipping on orders above ₹1,999 &nbsp;|&nbsp; Cash on Delivery available</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <a href="index.html" class="logo">URBAN<span>X</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="shop.html?sort=newest">New Arrivals</a>
+        <a href="shop.html?group=Men">Men</a>
+        <a href="shop.html?group=Women">Women</a>
+        <a href="shop.html?group=Sneakers">Sneakers</a>
+        <a href="shop.html?group=Accessories">Accessories</a>
+        <a href="shop.html?sale=1" class="sale-link">Sale</a>
+      </nav>
+      <div class="header-actions">
+        <a href="shop.html#shop-search" aria-label="Search">Search</a>
+        <a href="login.html" aria-label="Account">Account</a>
+        <a href="cart.html" aria-label="Cart">Cart (2)</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title-bar">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / <a href="cart.html">Cart</a> / Checkout</p>
+        <h1>Checkout</h1>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- Shown when there is nothing to check out -->
+      <div class="empty-state" id="checkout-empty" hidden>
+        <h2>Your cart is empty</h2>
+        <p>Add something to your cart before checking out.</p>
+        <a href="shop.html" class="btn btn-dark">Start Shopping</a>
+      </div>
+    </div>
+
+    <div class="container cart-layout" id="checkout-wrap">
+
+      <form class="checkout-form" action="#" onsubmit="return false">
+
+        <!-- ===== DELIVERY ADDRESS ===== -->
+        <section class="panel" aria-labelledby="addr-title">
+          <h2 id="addr-title">1. Delivery Address</h2>
+
+          <label class="option-card">
+            <input type="radio" name="address" value="home" checked>
+            <div>
+              <strong>Home <span style="font-weight:400">(sample address)</span></strong>
+              <span>Sample Name, 12 Sample Street, Alkapuri, Vadodara, Gujarat 390007 · 90000 00000</span>
+            </div>
+          </label>
+          <label class="option-card">
+            <input type="radio" name="address" value="office">
+            <div>
+              <strong>Office <span style="font-weight:400">(sample address)</span></strong>
+              <span>Sample Name, 45 Sample Road, Sayajigunj, Vadodara, Gujarat 390005 · 90000 00000</span>
+            </div>
+          </label>
+          <label class="option-card">
+            <input type="radio" name="address" value="new">
+            <div><strong>Add a new address</strong><span>Fill in the form below</span></div>
+          </label>
+
+          <div id="new-address" style="margin-top:24px" hidden>
+            <div class="form-row">
+              <div class="form-field"><label for="name">Full name</label><input type="text" id="name" autocomplete="name"></div>
+              <div class="form-field"><label for="phone">Mobile number</label><input type="tel" id="phone" autocomplete="tel" inputmode="numeric" maxlength="10" placeholder="10-digit number"></div>
+            </div>
+            <div class="form-field"><label for="addr1">Address line 1</label><input type="text" id="addr1" autocomplete="address-line1"></div>
+            <div class="form-field"><label for="addr2">Address line 2 (optional)</label><input type="text" id="addr2" autocomplete="address-line2"></div>
+            <div class="form-row">
+              <div class="form-field"><label for="city">City</label><input type="text" id="city" autocomplete="address-level2"></div>
+              <div class="form-field"><label for="pin">PIN code</label><input type="text" id="pin" inputmode="numeric" maxlength="6" autocomplete="postal-code"></div>
+            </div>
+            <div class="form-field">
+              <label for="state">State</label>
+              <select id="state" autocomplete="address-level1">
+                <option value="">Select state</option>
+                <option>Gujarat</option>
+                <option>Maharashtra</option>
+                <option>Rajasthan</option>
+                <option>Delhi</option>
+                <option>Karnataka</option>
+                <option>Tamil Nadu</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== PAYMENT ===== -->
+        <section class="panel" aria-labelledby="pay-title">
+          <h2 id="pay-title">2. Payment Method</h2>
+
+          <label class="option-card">
+            <input type="radio" name="payment" checked>
+            <div><strong>Cash on Delivery</strong><span>Pay in cash when your order arrives.</span></div>
+          </label>
+
+          <!-- Razorpay is NOT connected yet, so this option is disabled on purpose -->
+          <label class="option-card is-disabled">
+            <input type="radio" name="payment" disabled>
+            <div><strong>UPI / Cards / Netbanking</strong><span>Online payment is not available yet. It will be added after Razorpay is set up and tested.</span></div>
+          </label>
+        </section>
+      </form>
+
+      <!-- ===== ORDER SUMMARY (filled in by checkout.js) ===== -->
+      <aside class="summary" aria-label="Order summary">
+        <h2>Order Summary</h2>
+
+        <div id="mini-items"></div>
+
+        <div class="summary-row" style="margin-top:16px"><span>Subtotal</span><span id="sum-subtotal"></span></div>
+        <div class="summary-row"><span>Shipping</span><span id="sum-shipping"></span></div>
+        <div class="summary-row discount" id="sum-discount-row" hidden><span id="sum-discount-label">Coupon</span><span id="sum-discount"></span></div>
+
+        <div class="summary-total"><span>Total</span><span id="sum-total"></span></div>
+
+        <button type="button" class="btn btn-dark btn-block" id="place-order">Place Order</button>
+        <p class="form-hint" id="order-msg" role="status" style="margin-top:12px"></p>
+        <p class="summary-note">Place Order only checks your details for now. Real orders need the backend (Phase 3), and the final total will always be calculated on the server.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-footer">URBAN<span>X</span></a>
+        <p class="footer-tagline">Wear Your Identity.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html?group=Men">Men</a>
+        <a href="shop.html?group=Women">Women</a>
+        <a href="shop.html?group=Sneakers">Sneakers</a>
+        <a href="shop.html?group=Accessories">Accessories</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#">Shipping &amp; Delivery</a>
+        <a href="#">Returns &amp; Exchanges</a>
+        <a href="#">Size Guide</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <a href="login.html">Login / Sign up</a>
+        <a href="cart.html">Cart</a>
+        <a href="account.html#orders">Track Order</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 URBANX. All rights reserved.</p>
+      <p>Made in India</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/checkout.js"></script>
+
+</body>
+</html>
