@@ -1,7 +1,7 @@
 # URBANX – Wear Your Identity
 
 A premium fashion and sneaker online store for India (prices in ₹), built with plain **HTML, CSS and JavaScript**. No frameworks, no build step, no installs.
-live link:
+live link:https://silver-torte-44d691.netlify.app
 
 > **Project status:** Frontend demo. Browsing, search, filters, cart and wishlist work in the browser. Accounts, real orders and online payment need a backend and are **not built yet** (see [Roadmap](#roadmap)).
 
